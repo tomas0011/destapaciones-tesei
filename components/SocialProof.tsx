@@ -8,7 +8,7 @@ export default function SocialProof() {
       <div className="container">
         <h2 className="section-title">Verifica Nuestro Trabajo</h2>
         <p className="section-subtitle">
-          Mirá cómo resolvemos los problemas de destapación. Calidad asegurada en cada trabajo.
+          Mirá cómo resolvemos los problemas de destapación
         </p>
 
         <div className="reel-container">
@@ -66,8 +66,23 @@ export default function SocialProof() {
           background-color: white;
         }
 
+        .section-title {
+          font-size: 42px;
+          font-weight: 700;
+          color: #1a1a2e;
+          text-align: center;
+          margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+          font-size: 18px;
+          color: #666;
+          text-align: center;
+          margin-bottom: 48px;
+        }
+
         .reel-container {
-          max-width: 400px;
+          max-width: 360px;
           margin: 0 auto 48px;
           border-radius: 16px;
           overflow: hidden;
@@ -135,7 +150,11 @@ export default function SocialProof() {
 
         @media (max-width: 640px) {
           .reel-container {
-            max-width: 300px;
+            max-width: 280px;
+          }
+
+          .section-title {
+            font-size: 32px;
           }
         }
       `}</style>

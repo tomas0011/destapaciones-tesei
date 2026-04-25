@@ -3,35 +3,32 @@
 const services = [
   {
     icon: (
-      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
         <polyline points="22,6 12,13 2,6" />
       </svg>
     ),
-    title: "Destapaciones de Cañerías",
-    description:
-      "Desobstrucción de pluviales, cloacas y cocinas. Máquina tecnológica sin dañar caños. Solución definitiva a tus problemas de obstrucción.",
+    title: "Destapaciones",
+    description: "Desobstrucción de pluviales, cloacas y cocinas. Máquina tecnológica sin dañar caños.",
   },
   {
     icon: (
-      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
       </svg>
     ),
     title: "Plomería General",
-    description:
-      "Reparación de pérdidas de agua, cambio de griferías y caños. Instalaciones sanitarias profesionales. Todo tipo de arreglos domésticos.",
+    description: "Reparación de pérdidas de agua, cambio de griferías y caños. Instalaciones profesionales.",
   },
   {
     icon: (
-      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <circle cx="12" cy="12" r="10" />
         <polyline points="12 6 12 12 16 14" />
       </svg>
     ),
     title: "Emergencias 24/7",
-    description:
-      "Atención inmediata las 24 horas, los 7 días de la semana. Sin cargo a cualquier zona de CABA y GBA. Rápido en tu domicilio.",
+    description: "Atención inmediata las 24 horas. Sin cargo a cualquier zona de CABA y GBA.",
   },
 ];
 
@@ -41,8 +38,7 @@ export default function Services() {
       <div className="container">
         <h2 className="section-title">Nuestros Servicios</h2>
         <p className="section-subtitle">
-          Soluciones integrales para tu hogar o negocio. Profesionales especializados
-          con años de experiencia en el rubro.
+          Soluciones integrales para tu hogar o negocio
         </p>
 
         <div className="services-grid">
@@ -58,37 +54,53 @@ export default function Services() {
 
       <style jsx>{`
         .services {
-          background-color: white;
+          background-color: #fafafa;
+        }
+
+        .section-title {
+          font-size: 42px;
+          font-weight: 700;
+          color: #1a1a2e;
+          text-align: center;
+          margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+          font-size: 18px;
+          color: #666;
+          text-align: center;
+          margin-bottom: 48px;
         }
 
         .services-grid {
           display: grid;
           grid-template-columns: repeat(3, 1fr);
-          gap: 32px;
+          gap: 24px;
         }
 
         .service-card {
-          background: #f8fafc;
+          background: white;
           border-radius: 16px;
           padding: 32px;
-          border-left: 4px solid #0066cc;
+          border: 1px solid #e5e5e5;
           transition: all 0.3s ease;
         }
 
         .service-card:hover {
+          border-color: #dc2626;
+          box-shadow: 0 8px 30px rgba(220, 38, 38, 0.1);
           transform: translateY(-4px);
-          box-shadow: 0 8px 30px rgba(0, 102, 204, 0.15);
         }
 
         .service-icon {
-          width: 64px;
-          height: 64px;
-          background: linear-gradient(135deg, #0066cc 0%, #004499 100%);
+          width: 56px;
+          height: 56px;
+          background: #fef2f2;
           border-radius: 12px;
           display: flex;
           align-items: center;
           justify-content: center;
-          color: white;
+          color: #dc2626;
           margin-bottom: 20px;
         }
 
@@ -96,7 +108,7 @@ export default function Services() {
           font-size: 20px;
           font-weight: 600;
           color: #1a1a2e;
-          margin-bottom: 12px;
+          margin-bottom: 10px;
         }
 
         .service-description {
@@ -114,19 +126,14 @@ export default function Services() {
         @media (max-width: 640px) {
           .services-grid {
             grid-template-columns: 1fr;
-            gap: 20px;
+          }
+
+          .section-title {
+            font-size: 32px;
           }
 
           .service-card {
             padding: 24px;
-          }
-
-          .service-title {
-            font-size: 18px;
-          }
-
-          .service-description {
-            font-size: 14px;
           }
         }
       `}</style>

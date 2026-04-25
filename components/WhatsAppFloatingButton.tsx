@@ -25,8 +25,8 @@ export default function WhatsAppFloatingButton() {
       className="floating-whatsapp"
     >
       <svg
-        width="28"
-        height="28"
+        width="26"
+        height="26"
         viewBox="0 0 24 24"
         fill="white"
         xmlns="http://www.w3.org/2000/svg"
@@ -41,12 +41,12 @@ export default function WhatsAppFloatingButton() {
           right: 24px;
           width: 60px;
           height: 60px;
-          background-color: #25d366;
+          background-color: #dc2626;
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
-          box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+          box-shadow: 0 4px 20px rgba(220, 38, 38, 0.4);
           z-index: 1000;
           transition: all 0.3s ease;
           animation: pulse 2s infinite;
@@ -54,15 +54,15 @@ export default function WhatsAppFloatingButton() {
 
         .floating-whatsapp:hover {
           transform: scale(1.1);
-          box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
+          box-shadow: 0 6px 25px rgba(220, 38, 38, 0.5);
         }
 
         @keyframes pulse {
           0%, 100% {
-            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            box-shadow: 0 4px 20px rgba(220, 38, 38, 0.4);
           }
           50% {
-            box-shadow: 0 4px 25px rgba(37, 211, 102, 0.6);
+            box-shadow: 0 4px 25px rgba(220, 38, 38, 0.6);
           }
         }
 

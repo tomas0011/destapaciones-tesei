@@ -79,7 +79,7 @@ export default function Footer() {
 
       <style jsx>{`
         .footer {
-          background-color: #1a1a2e;
+          background-color: #dc2626;
           color: white;
           padding: 60px 0 24px;
         }
@@ -100,13 +100,13 @@ export default function Footer() {
 
         .footer-description {
           font-size: 14px;
-          color: rgba(255, 255, 255, 0.7);
+          color: rgba(255, 255, 255, 0.85);
           line-height: 1.6;
         }
 
         .footer-title {
           font-size: 16px;
-          font-weight: 600;
+          font-weight: 700;
           color: white;
           margin-bottom: 16px;
         }
@@ -117,16 +117,17 @@ export default function Footer() {
           gap: 8px;
           margin-bottom: 12px;
           font-size: 14px;
-          color: rgba(255, 255, 255, 0.8);
+          color: rgba(255, 255, 255, 0.9);
         }
 
         .contact-item a {
-          color: #25d366;
-          transition: color 0.3s ease;
+          color: white;
+          font-weight: 600;
+          transition: opacity 0.3s ease;
         }
 
         .contact-item a:hover {
-          color: #128c7e;
+          opacity: 0.8;
         }
 
         .contact-icon {
@@ -142,7 +143,7 @@ export default function Footer() {
           width: 40px;
           height: 40px;
           border-radius: 50%;
-          background: rgba(255, 255, 255, 0.1);
+          background: rgba(255, 255, 255, 0.2);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -151,19 +152,20 @@ export default function Footer() {
         }
 
         .social-link:hover {
-          background: #0066cc;
+          background: white;
+          color: #dc2626;
           transform: translateY(-2px);
         }
 
         .footer-bottom {
-          border-top: 1px solid rgba(255, 255, 255, 0.1);
+          border-top: 1px solid rgba(255, 255, 255, 0.2);
           padding-top: 24px;
           text-align: center;
         }
 
         .footer-bottom p {
           font-size: 13px;
-          color: rgba(255, 255, 255, 0.5);
+          color: rgba(255, 255, 255, 0.7);
         }
 
         @media (max-width: 768px) {
